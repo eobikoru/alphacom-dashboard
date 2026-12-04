@@ -25,6 +25,8 @@ import {
   Megaphone,
   MessageSquare,
   Newspaper,
+  TrendingUp,
+  Zap,
   type LucideIcon,
 } from "lucide-react"
 import { getAdminInfo } from "@/lib/auth"
@@ -74,6 +76,16 @@ const storeNavigation: NavItem[] = [
     name: "Banners",
     href: "/banners",
     icon: Image,
+  },
+  {
+    name: "Flash Sales",
+    href: "/homepage/flash-sales",
+    icon: Zap,
+  },
+  {
+    name: "Top Sales",
+    href: "/homepage/top-sales",
+    icon: TrendingUp,
   },
   {
     name: "Promotions",
